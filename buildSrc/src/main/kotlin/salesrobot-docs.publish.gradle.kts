@@ -11,7 +11,7 @@ configure<PublishingExtension> {
             pom {
                 name.set("SalesRobot API")
                 description.set("SalesRobot backend API documentation")
-                url.set("https://www.github.com/stainless-sdks/salesrobot-docs-java")
+                url.set("https://www.github.com/rohitpandit/SalesRobot-SDK")
 
                 licenses {
                     license {
@@ -26,9 +26,9 @@ configure<PublishingExtension> {
                 }
 
                 scm {
-                    connection.set("scm:git:git://github.com/stainless-sdks/salesrobot-docs-java.git")
-                    developerConnection.set("scm:git:git://github.com/stainless-sdks/salesrobot-docs-java.git")
-                    url.set("https://github.com/stainless-sdks/salesrobot-docs-java")
+                    connection.set("scm:git:git://github.com/rohitpandit/SalesRobot-SDK.git")
+                    developerConnection.set("scm:git:git://github.com/rohitpandit/SalesRobot-SDK.git")
+                    url.set("https://github.com/rohitpandit/SalesRobot-SDK")
                 }
 
                 versionMapping {
